@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0E1017">
+  <meta name="description" content="Now — press one button to capture the exact state of a moment. Local-first, nothing is ever uploaded.">
+  <title>Now. — Remember the exact state of a moment</title>
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top">NOW</a>
+      <nav class="nav">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#screenshots">Screenshots</a>
+        <a class="nav-download" href="#download">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-art reveal" aria-hidden="true">
+          <span class="hero-ring r1"></span>
+          <span class="hero-ring r2"></span>
+          <canvas id="heroCanvas"></canvas>
+        </div>
+        <h1 class="hero-title reveal">Remember the exact state of a moment.</h1>
+        <p class="hero-sub reveal">
+          Press one button. Now seals the time, the place, the weather, the battery, the network,
+          even the tilt of your device into a single fingerprint of that instant.
+        </p>
+        <div class="hero-badges reveal">
+          <span>Local-first</span>
+          <span>No accounts</span>
+          <span>No ads</span>
+          <span>Nothing uploaded</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="download">
+      <div class="wrap download-inner reveal">
+        <h2 class="section-title">Get Now</h2>
+        <p class="section-sub">Free. Works offline. Your data never leaves your device.</p>
+
+        <div class="download-buttons">
+          <a class="btn-android" href="Now.apk" download>
+            <svg class="android-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M6 17.5c0 .83.67 1.5 1.5 1.5S9 18.33 9 17.5 8.33 16 7.5 16 6 16.67 6 17.5zm9 0c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5zM16 9h-8c-.55 0-1 .45-1 1v4c0 .55.45 1 1 1h8c.55 0 1-.45 1-1v-4c0-.55-.45-1-1-1zm-7.5 6.5c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm7 0c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM17.5 9.5l1.3-2.25c.14-.24.06-.55-.18-.69-.24-.14-.55-.06-.69.18L16.63 9H7.37L6.07 6.74c-.14-.24-.45-.32-.69-.18-.24.14-.32.45-.18.69L6.5 9.5C5.62 10.26 5 11.24 5 12.5V19h14v-6.5c0-1.26-.62-2.24-1.5-3z"/>
+            </svg>
+            <span class="btn-text">
+              <span class="btn-title">Download for Android</span>
+              <span class="btn-sub">APK · free · works offline</span>
+            </span>
+          </a>
+
+          <div class="or-sep"><span>or</span></div>
+
+          <a class="btn-pwa" href="https://hellenicdev.eu/pwa/" target="_blank" rel="noopener">
+            <svg class="pwa-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm3.59-9L12 15.59 8.41 12 12 8.41 14.59 11 16 9.59 13.41 7 12 8.41 8.41 12 12 15.59 13.41 14.18 16 16.77 17.41 15.36z"/>
+            </svg>
+            <span class="btn-text">
+              <span class="btn-title">Install the PWA version</span>
+              <span class="btn-sub">iPhones · Safari · Share, then Add to Home Screen</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <div class="wrap">
+        <h2 class="section-title reveal">One button. Eight moments of context.</h2>
+        <p class="section-sub reveal">Each Now captures exactly what you chose to enable.</p>
+        <div class="feature-grid">
+          <div class="feature reveal">
+            <span class="feature-tag">TIME</span>
+            <h3>Date &amp; time</h3>
+            <p>The exact moment captured.</p>
+          </div>
+          <div class="feature reveal">
+            <span class="feature-tag">PLACE</span>
+            <h3>Location</h3>
+            <p>Where you were.</p>
+          </div>
+          <div class="feature reveal">
+            <span class="feature-tag">ENVIRONMENT</span>
+            <h3>Weather</h3>
+            <p>Temperature and conditions where you were.</p>
+          </div>
+          <div class="feature reveal">
+            <span class="feature-tag">DEVICE</span>
+            <h3>Battery</h3>
+            <p>Battery level at this moment.</p>
+          </div>
+          <div class="feature reveal">
+            <span class="feature-tag">DEVICE</span>
+            <h3>Charging</h3>
+            <p>Whether the device was charging.</p>
+          </div>
+          <div class="feature reveal">
+            <span class="feature-tag">DEVICE</span>
+            <h3>Network</h3>
+            <p>How you were connected.</p>
+          </div>
+          <div class="feature reveal">
+            <span class="feature-tag">DEVICE</span>
+            <h3>Orientation</h3>
+            <p>How your device was tilted.</p>
+          </div>
+          <div class="feature reveal">
+            <span class="feature-tag">MEDIA</span>
+            <h3>Now playing</h3>
+            <p>What was playing on your device.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="how">
+      <div class="wrap">
+        <h2 class="section-title reveal">How it works</h2>
+        <div class="steps">
+          <div class="step reveal">
+            <span class="step-num">1</span>
+            <h3>Press NOW</h3>
+            <p>The moment is captured in a single tap.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step-num">2</span>
+            <h3>It is sealed</h3>
+            <p>Everything folds into a fingerprint of the instant. It cannot be edited.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step-num">3</span>
+            <h3>Revisit anytime</h3>
+            <p>Browse your history as a timeline, cards, or a memory wall.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="privacy">
+      <div class="wrap">
+        <h2 class="section-title reveal">Private by design</h2>
+        <ul class="privacy-list">
+          <li class="reveal">Your Nows, settings and captured data stay on this device.</li>
+          <li class="reveal">No accounts, no servers, no analytics, no ads.</li>
+          <li class="reveal">Weather is the only feature that uses the network: if enabled, your approximate location is sent to open-meteo.com at the moment of capture.</li>
+          <li class="reveal">Export your history as a <code>.now</code> file and import it on another device. The file is yours.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="screenshots" class="screenshots">
+      <div class="wrap">
+        <h2 class="section-title reveal">Screenshots</h2>
+        <p class="section-sub reveal">Tap an image to enlarge.</p>
+        <div class="shot-grid">
+          <figure class="shot reveal" data-title="Home — the latest Now">
+            <img src="screenshots/home.png" alt="Now home screen showing the latest captured moment" loading="lazy">
+            <figcaption>Home</figcaption>
+          </figure>
+          <figure class="shot reveal" data-title="Detail — a sealed moment">
+            <img src="screenshots/detail.png" alt="Now detail screen with full captured information" loading="lazy">
+            <figcaption>Detail</figcaption>
+          </figure>
+          <figure class="shot reveal" data-title="History — your moments">
+            <img src="screenshots/history.png" alt="Now history screen with the timeline view" loading="lazy">
+            <figcaption>History</figcaption>
+          </figure>
+          <figure class="shot reveal" data-title="Settings — what Now remembers">
+            <img src="screenshots/settings.png" alt="Now settings screen with capability toggles" loading="lazy">
+            <figcaption>Settings</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="wordmark" href="#top">NOW</a>
+      <div class="footer-links">
+        <a href="https://github.com/hellenicdev/now" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://hellenicdev.eu/pwa/" target="_blank" rel="noopener">PWA</a>
+        <a href="Now.apk" download>Android APK</a>
+        <a href="https://ko-fi.com/hellenicdev" target="_blank" rel="noopener">Support</a>
+      </div>
+      <p class="footer-note">Now 0.1.0 &middot; Made with care. &middot; This page is about the project — the product is the app.</p>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Screenshot preview">
+    <button class="lightbox-close" aria-label="Close">&#10005;</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <div id="kofi-widget" aria-label="Donate"></div>
+
+  <script src="fingerprint.js"></script>
+  <script src="https://storage.ko-fi.com/cdn/widget/Widget_2.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
