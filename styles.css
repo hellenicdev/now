@@ -44,6 +44,10 @@ img {
   display: block;
 }
 
+.hidden {
+  display: none !important;
+}
+
 .wrap {
   width: 100%;
   max-width: 1040px;
