@@ -1,6 +1,8 @@
 (function () {
   'use strict';
 
+  document.documentElement.classList.add('js');
+
   // Hero fingerprint — generated with the same deterministic engine as the app.
   var canvas = document.getElementById('heroCanvas');
   var dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -38,8 +40,26 @@
 
   // Scroll reveal
   var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  var ioActive = false;
+
+  function inView(r) {
+    var rect = r.getBoundingClientRect();
+    return rect.top < window.innerHeight && rect.bottom > 0;
+  }
+
+  function revealInView() {
+    reveals.forEach(function (r) {
+      if (inView(r)) r.classList.add('visible');
+    });
+  }
+
+  function revealAll() {
+    reveals.forEach(function (r) { r.classList.add('visible'); });
+  }
+
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
+      ioActive = true;
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
           entry.target.classList.add('visible');
@@ -48,9 +68,19 @@
       });
     }, { threshold: 0.15 });
     reveals.forEach(function (r) { io.observe(r); });
+    // Safety net: reveal anything already on screen shortly after load.
+    setTimeout(revealInView, 900);
   } else {
-    reveals.forEach(function (r) { r.classList.add('visible'); });
+    revealAll();
   }
+
+  // Fallback for browsers where the observer never fires.
+  window.addEventListener('scroll', function () {
+    if (!ioActive) revealInView();
+  }, { passive: true });
+  window.addEventListener('load', function () {
+    if (!ioActive) revealAll();
+  });
 
   // Screenshot lightbox
   var lightbox = document.getElementById('lightbox');
